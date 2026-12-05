@@ -6,8 +6,27 @@
 
 **Quantumult X（简称圈 X）** 是一款运行于 **iOS / iPadOS / macOS** 平台的高级网络代理客户端，集成节点管理、规则分流、策略组与脚本能力，适合日常代理与高级网络控制场景。
 
-**支持协议包括**：\
-Shadowsocks（SS）、ShadowsocksR（SSR）、VMess、VLESS、Trojan、HTTP / HTTPS、SOCKS5 等。
+<a name="quantumult-x-get-subscription-url"></a>
+
+## 获取订阅地址
+
+登录机场用户中心，找到 **Quantumult X（圈 X）** 对应的节点订阅入口并复制地址。已有地址可直接[添加订阅节点资源](#quantumult-x-add-subscription-resource)。
+
+复制地址前可关闭浏览器自动翻译，避免链接被改写。
+
+✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+
+按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
+
+<a name="quantumult-x-download"></a>
+
+## Quantumult X 客户端下载
+
+<img src="https://i.eoht.net/logo/qx.webp" alt="" width="28"> [**Quantumult X**](https://apps.apple.com/us/app/quantumult-x/id1443988620)
+
+Quantumult X（圈X），一款功能强大的 iOS / macOS 网络代理工具，支持 SS / SSR / V2Ray / Trojan / HTTP(S)。
+
+**支持协议包括**：Shadowsocks（SS）、ShadowsocksR（SSR）、VMess、VLESS、Trojan、HTTP / HTTPS、SOCKS5 等。
 
 本文以 iPhone/iPad 界面说明节点资源导入和运行模式；macOS 等平台请核对 App Store 兼容条件与对应界面，不把手机截图视为所有平台的通用步骤。
 
@@ -19,14 +38,6 @@ Shadowsocks（SS）、ShadowsocksR（SSR）、VMess、VLESS、Trojan、HTTP / HT
 | 权限 | 首次连接允许系统 VPN 配置；基础连接不需要启用 MitM |
 
 配置由节点资源、策略组和分流规则共同组成。格式参考 [开发者 sample.conf](https://github.com/crossutility/Quantumult-X/blob/master/sample.conf)，系统要求参考 [App Store](https://apps.apple.com/us/app/quantumult-x/id1443988620)。
-
-<a name="quantumult-x-download"></a>
-
-## Quantumult X 客户端下载
-
-<img src="https://i.eoht.net/logo/qx.webp" alt="" width="28"> [**Quantumult X**](https://apps.apple.com/us/app/quantumult-x/id1443988620)
-
-Quantumult X（圈X），一款功能强大的 iOS / macOS 网络代理工具，支持 SS / SSR / V2Ray / Trojan / HTTP(S)。
 
 <a name="quantumult-x-download-notes"></a>
 
@@ -44,17 +55,6 @@ Quantumult X（圈X），一款功能强大的 iOS / macOS 网络代理工具，
 <a name="quantumult-x-subscription-setup"></a>
 
 ## Quantumult X 添加订阅
-
-<a name="quantumult-x-get-subscription-url"></a>
-
-### 获取订阅地址
-
-✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
-
-按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
-
-登录机场官网后台，复制 **订阅链接**。\
-⚠️ 建议关闭浏览器自动翻译功能，避免订阅链接被破坏。
 
 <a name="quantumult-x-add-subscription-resource"></a>
 
